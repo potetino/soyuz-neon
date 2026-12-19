@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>АРГОН</string>
+<key>CFBundleDisplayName</key><string>АРГОН</string>
+<key>CFBundleIdentifier</key><string>local.soyuzneon.argontransfer</string>
+<key>CFBundleExecutable</key><string>ArgonTransfer</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.1</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleIconFile</key><string>AppIcon.icns</string>
+<key>CFBundleDevelopmentRegion</key><string>ru</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>LSFileQuarantineEnabled</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSLocalNetworkUsageDescription</key><string>Принимать соединения от вашей платы АРГОН для получения каталога и передачи выбранных файлов.</string>
+<key>NSDownloadsFolderUsageDescription</key><string>Сохранять принятые с Неона файлы в выбранной папке.</string>
+<key>CFBundleDocumentTypes</key><array><dict>
+<key>CFBundleTypeName</key><string>Файлы для Неона</string>
+<key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>None</string>
+<key>LSItemContentTypes</key><array><string>public.data</string></array>
+</dict></array>
+</dict></plist>
