@@ -1,0 +1,11 @@
+[
+  {
+    "file": "A2.DRV",
+    "id": "A2PICO",
+    "start": "161300",
+    "end": "161377",
+    "min_version": 257,
+    "word": "пикостатус",
+    "reply": "A2PICO отвечает."
+  }
+]

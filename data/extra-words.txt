@@ -1,0 +1,16 @@
+help шпаргалка пособие подсобка
+identity паспорт-пк визитка
+status сводка-пк диагностика-пк
+memory памятка-озу объём-озу
+time циферблат часы-пк
+tasks исполняемые занятость-пк
+devices оснащение-пк оборудование-пк
+volumes тома-пк накопители-данных
+help manual guide hints usage commands reference instructions how-to quickstart assistance cheatsheet справочник-ос напоминалка-команд хелп хелпер
+identity whoami whoareyou introduce identity system-name about-system identification знакомство-с-неоном представление-системы о-компьютере
+status summary overview sysinfo system-info computer-info health system-status report diagnostics machine-info инфо-пк системный-отчет сводные-данные
+memory mem freemem free-memory ram-size ram-info ram-usage available-memory memory-usage free-ram ram-free memory-info мемори объем-озушки оперативная-память-пк
+time clock now daytime localtime local-time current-time what-time time-now system-time wall-clock тайм часы-эвм который-час-сейчас
+tasks jobs processes running running-apps current-tasks active-tasks task-list open-windows tasklist task-manager процессы-ос запущенные-процессы активные-процессы
+devices hardware peripherals boards cards hardware-info connected-devices device-list adapters expansion-cards подключенные-карты железки платы-эвм аппаратура-пк
+volumes drives disks storage filesystems mounts media disk-space disk-info disk-list free-space drive-list носители-данных винчестеры дисковые-устройства
