@@ -1,0 +1,6 @@
+[plugininstall]
+description=NEODIA DNFS disk images for Double Commander (macOS)
+type=wcx
+file=neodia.wcx
+defaultdir=neodia
+defaultextension=neodia
